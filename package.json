@@ -1,0 +1,52 @@
+{
+  "name": "greennest",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.16",
+    "firebase": "^12.4.0",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.552.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-hook-form": "^7.65.0",
+    "react-hot-toast": "^2.6.0",
+    "react-router-dom": "^7.9.4",
+    "swiper": "^12.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/react": "^19.1.16",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.4",
+    "autoprefixer": "^10.4.21",
+    "daisyui": "^5.3.10",
+    "eslint": "^9.36.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.22",
+    "globals": "^16.4.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.16",
+    "vite": "^7.1.7"
+  },
+  "description": "``` green-nest/ ├─ public/ │  ├─ plants.json             # your data (6+ items) │  └─ logo.svg ├─ src/ │  ├─ assets/                 # images (optional) │  ├─ components/ │  │  ├─ Navbar.jsx │  │  ├─ Footer.jsx │  │  ├─ PlantCard.jsx │  │  ├─ Rating.jsx │  │  ├─ HeroSlider.jsx       # Swiper or Framer Motion │  │  ├─ Tips.jsx │  │  ├─ Experts.jsx │  │  └─ ExtraEcoIdeas.jsx │  ├─ context/ │  │  └─ AuthContext.jsx │  ├─ layouts/ │  │  └─ MainLayout.jsx │  ├─ pages/ │  │  ├─ Home.jsx │  │  ├─ PlantDetails.jsx     # protected │  │  ├─ Profile.jsx          # protected │  │  ├─ Login.jsx │  │  ├─ Register.jsx │  │  └─ NotFound.jsx │  ├─ routes/ │  │  └─ PrivateRoute.jsx │  ├─ services/ │  │  ├─ firebase.js │  │  └─ validators.js │  ├─ main.jsx │  └─ App.jsx                 # RouterProvider lives here └─ .env.local                 # Firebase keys (VITE_*) ```",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/programming-hero-web-course2/b12-a9-firesheild-radiumSodium.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/programming-hero-web-course2/b12-a9-firesheild-radiumSodium/issues"
+  },
+  "homepage": "https://github.com/programming-hero-web-course2/b12-a9-firesheild-radiumSodium#readme"
+}

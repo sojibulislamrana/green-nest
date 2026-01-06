@@ -1,0 +1,98 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 10,
+    "careLevel": "Easy",
+    "description": "A hardy, upright succulent that tolerates low light and helps remove indoor toxins.",
+    "image": "https://images.pexels.com/photos/9707379/pexels-photo-9707379.jpeg?_gl=1*153z06n*_ga*MTc3Nzk4NzY0Ny4xNzYxOTc2MDQy*_ga_8JE65Q40S6*czE3NjE5NzYwNDEkbzEkZzEkdDE3NjE5NzYwOTEkajEwJGwwJGgw",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "ZZ Plant",
+    "category": "Low Light",
+    "price": 22,
+    "rating": 4.7,
+    "availableStock": 15,
+    "careLevel": "Easy",
+    "description": "Glossy, thick leaflets that store water, perfect for offices and apartments with indirect light.",
+    "image": "https://images.pexels.com/photos/2100345/pexels-photo-2100345.jpeg?_gl=1*wpw7f5*_ga*MTc3Nzk4NzY0Ny4xNzYxOTc2MDQy*_ga_8JE65Q40S6*czE3NjE5NzYwNDEkbzEkZzEkdDE3NjE5NzYyMzIkajU5JGwwJGgw",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 3,
+    "plantName": "Monstera Deliciosa",
+    "category": "Tropical",
+    "price": 35,
+    "rating": 4.9,
+    "availableStock": 6,
+    "careLevel": "Medium",
+    "description": "Iconic split leaves, fast-growing, loves bright indirect light and occasional misting.",
+    "image": "https://images.pexels.com/photos/34454855/pexels-photo-34454855.jpeg?_gl=1*1obp174*_ga*MTc3Nzk4NzY0Ny4xNzYxOTc2MDQy*_ga_8JE65Q40S6*czE3NjE5NzYwNDEkbzEkZzEkdDE3NjE5NzYzMTkkajU5JGwwJGgw",
+    "providerName": "Leaf & Loft Co."
+  },
+  {
+    "plantId": 4,
+    "plantName": "Peace Lily",
+    "category": "Flowering",
+    "price": 20,
+    "rating": 4.6,
+    "availableStock": 12,
+    "careLevel": "Easy",
+    "description": "Elegant white blooms, great air purifier, droops when thirsty so watering is easy to track.",
+    "image": "https://images.pexels.com/photos/14378312/pexels-photo-14378312.jpeg?_gl=1*cp235h*_ga*MTc3Nzk4NzY0Ny4xNzYxOTc2MDQy*_ga_8JE65Q40S6*czE3NjE5NzYwNDEkbzEkZzEkdDE3NjE5NzY1ODkkajM1JGwwJGgw",
+    "providerName": "Leaf & Loft Co."
+  },
+  {
+    "plantId": 5,
+    "plantName": "Pothos Golden",
+    "category": "Trailing",
+    "price": 14,
+    "rating": 4.8,
+    "availableStock": 20,
+    "careLevel": "Easy",
+    "description": "Fast-growing vine with variegated leaves, thrives in a wide range of light conditions.",
+    "image": "https://images.pexels.com/photos/19016017/pexels-photo-19016017.jpeg?_gl=1*omodbh*_ga*MTc3Nzk4NzY0Ny4xNzYxOTc2MDQy*_ga_8JE65Q40S6*czE3NjE5NzYwNDEkbzEkZzEkdDE3NjE5NzY0MTMkajQ2JGwwJGgw",
+    "providerName": "GreenNest Bangladesh"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Chinese Evergreen",
+    "category": "Decorative Foliage",
+    "price": 19,
+    "rating": 4.5,
+    "availableStock": 9,
+    "careLevel": "Easy",
+    "description": "Colorful patterned leaves, tolerates low to medium light, good for bedrooms and corridors.",
+    "image": "https://images.pexels.com/photos/3119964/pexels-photo-3119964.jpeg?_gl=1*1lihp5y*_ga*MTc3Nzk4NzY0Ny4xNzYxOTc2MDQy*_ga_8JE65Q40S6*czE3NjE5NzYwNDEkbzEkZzEkdDE3NjE5NzY0NzMkajU5JGwwJGgw",
+    "providerName": "GreenNest Bangladesh"
+  },
+  {
+    "plantId": 7,
+    "plantName": "Rubber Plant",
+    "category": "Statement Plant",
+    "price": 28,
+    "rating": 4.7,
+    "availableStock": 7,
+    "careLevel": "Medium",
+    "description": "Glossy, broad leaves; prefers bright filtered light and regular wiping of leaves to shine.",
+    "image": "https://images.pexels.com/photos/8989423/pexels-photo-8989423.jpeg?_gl=1*1di9p62*_ga*MTc3Nzk4NzY0Ny4xNzYxOTc2MDQy*_ga_8JE65Q40S6*czE3NjE5NzYwNDEkbzEkZzEkdDE3NjE5NzY1MzAkajIkbDAkaDA.",
+    "providerName": "Dhaka Botanic Hub"
+  },
+  {
+    "plantId": 8,
+    "plantName": "Areca Palm",
+    "category": "Air Purifier",
+    "price": 30,
+    "rating": 4.6,
+    "availableStock": 5,
+    "careLevel": "Medium",
+    "description": "Feathery palm fronds that add a tropical vibe; likes bright indirect light and consistent moisture.",
+    "image": "https://images.pexels.com/photos/18063064/pexels-photo-18063064.jpeg?_gl=1*4gzm9q*_ga*MTc3Nzk4NzY0Ny4xNzYxOTc2MDQy*_ga_8JE65Q40S6*czE3NjE5NzYwNDEkbzEkZzEkdDE3NjE5NzY2NDAkajU5JGwwJGgw",
+    "providerName": "Dhaka Botanic Hub"
+  }
+]
